@@ -8,7 +8,7 @@
 /* Shown in About, and kept equal to sw.js's VERSION by tests/version.test.js.
    The old hardcoded "2.0" never moved, so the one place a user looks to check
    whether an update landed was the one place that could not tell them. */
-const APP_VERSION = '3.33.0';
+const APP_VERSION = '3.33.1';
 
 /* What changed, per release.
 
@@ -16,6 +16,10 @@ const APP_VERSION = '3.33.0';
    entry here or the order slips, so a release cannot quietly ship without
    telling the user what it did. */
 const RELEASES = [
+  {v:'3.33.1', date:'2026-12-01', time:'12:19',
+   zh:['开始统计从手机主屏幕打开这个 App 的次数（用 GoatCounter，不用 Cookie，不记录个人资料），让我们知道哪些 App 最常用。'],
+   en:['The app now counts how often it is opened from the phone’s home screen (with GoatCounter: no cookies, no personal data), so we can see which apps people use most.'],
+   ms:['Aplikasi kini mengira berapa kali ia dibuka dari skrin utama telefon (dengan GoatCounter: tanpa kuki, tiada data peribadi), supaya kami tahu aplikasi mana yang paling banyak digunakan.']},
   {v:'3.33.0', date:'2026-11-27', time:'21:23',
    zh:['通知页新增「公告栏」：看 Public InfoBanjir 的洪水预测和洪水警告海报（全部州），以及气象局目前生效的警告，并可一键打开两个网站', 'InfoBanjir 有新公告时会通知你（设置 → 通知里可以关掉），点通知直接打开公告栏'],
    en:['New \u201cNotice board\u201d tab on the Alerts page: Public InfoBanjir\u2019s flood forecast and flood warning posters (every state) and MetMalaysia\u2019s warnings in force, with buttons to open both websites', 'You are told when InfoBanjir posts a new notice (can be turned off under Settings \u2192 Notifications); tapping it opens the board'],
