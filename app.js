@@ -8,7 +8,7 @@
 /* Shown in About, and kept equal to sw.js's VERSION by tests/version.test.js.
    The old hardcoded "2.0" never moved, so the one place a user looks to check
    whether an update landed was the one place that could not tell them. */
-const APP_VERSION = '3.33.1';
+const APP_VERSION = '3.33.2';
 
 /* What changed, per release.
 
@@ -16,6 +16,10 @@ const APP_VERSION = '3.33.1';
    entry here or the order slips, so a release cannot quietly ship without
    telling the user what it did. */
 const RELEASES = [
+  {v:'3.33.2', date:'2026-12-01', time:'13:35',
+   zh:['修好：没网时从主屏幕打开的次数，有时会被算到另一个 App 上，现在每个 App 只算自己的。'],
+   en:['Fixed: opens from the home screen made without internet were sometimes counted for another app; each app now counts only its own.'],
+   ms:['Dibaiki: bukaan dari skrin utama tanpa internet kadangkala dikira untuk aplikasi lain; kini setiap aplikasi hanya mengira bukaannya sendiri.']},
   {v:'3.33.1', date:'2026-12-01', time:'12:19',
    zh:['开始统计从手机主屏幕打开这个 App 的次数（用 GoatCounter，不用 Cookie，不记录个人资料），让我们知道哪些 App 最常用。'],
    en:['The app now counts how often it is opened from the phone’s home screen (with GoatCounter: no cookies, no personal data), so we can see which apps people use most.'],
