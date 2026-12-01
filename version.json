@@ -1,6 +1,20 @@
 {
- "v": "3.33.0",
+ "v": "3.33.1",
  "releases": [
+  {
+   "v": "3.33.1",
+   "date": "2026-12-01",
+   "time": "12:19",
+   "zh": [
+    "开始统计从手机主屏幕打开这个 App 的次数（用 GoatCounter，不用 Cookie，不记录个人资料），让我们知道哪些 App 最常用。"
+   ],
+   "en": [
+    "The app now counts how often it is opened from the phone’s home screen (with GoatCounter: no cookies, no personal data), so we can see which apps people use most."
+   ],
+   "ms": [
+    "Aplikasi kini mengira berapa kali ia dibuka dari skrin utama telefon (dengan GoatCounter: tanpa kuki, tiada data peribadi), supaya kami tahu aplikasi mana yang paling banyak digunakan."
+   ]
+  },
   {
    "v": "3.33.0",
    "date": "2026-11-27",
@@ -103,23 +117,6 @@
    ],
    "ms": [
     "Lapisan cuaca kini menerangkan apa yang ditunjukkan: radar ialah hujan yang sedang turun, satelit ialah awan; menu, garis masa dan petunjuk menerangkannya, dan imej terbaharu ditanda “terkini”"
-   ]
-  },
-  {
-   "v": "3.30.0",
-   "date": "2026-11-11",
-   "time": "13:36",
-   "zh": [
-    "地图新增「天气图层」（左下角按钮）：MetMalaysia 雷达看过去 1 小时的雨区，日本气象厅 Himawari 卫星看过去 3 小时的云（红外或可见光）",
-    "按 ▶ 播放动画，看雨和云往哪里移动；图层默认关着，用到时才下载"
-   ],
-   "en": [
-    "New weather layers on the map (button at bottom left): MetMalaysia radar shows rain over the last hour, and JMA’s Himawari satellite shows cloud over the last 3 hours (infrared or visible)",
-    "Press ▶ to play them and see where the rain and cloud are heading; layers are off until you choose one, and only then downloaded"
-   ],
-   "ms": [
-    "Lapisan cuaca baharu pada peta (butang di kiri bawah): radar MetMalaysia menunjukkan hujan sejam lepas, dan satelit Himawari JMA menunjukkan awan 3 jam lepas (inframerah atau cahaya nampak)",
-    "Tekan ▶ untuk memainkannya dan lihat ke mana hujan dan awan bergerak; lapisan ditutup sehingga anda memilih satu, dan hanya dimuat turun ketika itu"
    ]
   }
  ]
