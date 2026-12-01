@@ -1,6 +1,20 @@
 {
- "v": "3.33.1",
+ "v": "3.33.2",
  "releases": [
+  {
+   "v": "3.33.2",
+   "date": "2026-12-01",
+   "time": "13:35",
+   "zh": [
+    "修好：没网时从主屏幕打开的次数，有时会被算到另一个 App 上，现在每个 App 只算自己的。"
+   ],
+   "en": [
+    "Fixed: opens from the home screen made without internet were sometimes counted for another app; each app now counts only its own."
+   ],
+   "ms": [
+    "Dibaiki: bukaan dari skrin utama tanpa internet kadangkala dikira untuk aplikasi lain; kini setiap aplikasi hanya mengira bukaannya sendiri."
+   ]
+  },
   {
    "v": "3.33.1",
    "date": "2026-12-01",
@@ -103,20 +117,6 @@
    ],
    "ms": [
     "Dibaiki: bahagian bawah peta terlindung sedikit oleh bar navigasi, menyembunyikan baris kedua kredit; kredit juga kini lebih pendek"
-   ]
-  },
-  {
-   "v": "3.30.1",
-   "date": "2026-11-11",
-   "time": "13:53",
-   "zh": [
-    "天气图层写清楚了：雷达看的是正在下的雨，卫星看的是云；选单、时间轴和图例都有说明，最新一帧会标「最新」"
-   ],
-   "en": [
-    "The weather layers now say what they show: radar is rain falling now, satellite is cloud; the menu, timeline and legend explain it, and the newest frame is marked “latest”"
-   ],
-   "ms": [
-    "Lapisan cuaca kini menerangkan apa yang ditunjukkan: radar ialah hujan yang sedang turun, satelit ialah awan; menu, garis masa dan petunjuk menerangkannya, dan imej terbaharu ditanda “terkini”"
    ]
   }
  ]
