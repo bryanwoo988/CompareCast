@@ -12,10 +12,12 @@
 (function () {
   var p = location.pathname.replace(/^\/CompareCast(\/|$)/i, '/MYForecast/');
   if (p.indexOf('/MYForecast/') !== 0) p = '/MYForecast/';
-  location.replace(p + location.search + location.hash);
+  /* from=comparecast tells the app to show how to add the new icon */
+  var q = location.search ? location.search + '&' : '?';
+  location.replace(p + q + 'from=comparecast' + location.hash);
 })();
 </script>
-<meta http-equiv="refresh" content="0; url=https://bryanwoo988.github.io/MYForecast/">
+<meta http-equiv="refresh" content="0; url=https://bryanwoo988.github.io/MYForecast/?from=comparecast">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0e1430;color:#fff;font:16px -apple-system,system-ui,sans-serif;text-align:center}a{color:#8ab4ff}</style>
 </head>
 <body>

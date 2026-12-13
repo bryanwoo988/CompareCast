@@ -16,6 +16,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
   const wins = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
   for (const w of wins) {
     const u = new URL(w.url);
-    try { w.navigate('/MYForecast/' + u.search + u.hash); } catch (err) {}
+    const q = u.search ? u.search + '&' : '?';
+    try { w.navigate('/MYForecast/' + q + 'from=comparecast' + u.hash); } catch (err) {}
   }
 })()));
